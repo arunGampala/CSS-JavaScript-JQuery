@@ -1,0 +1,67 @@
+.gradient-background {
+  background: linear-gradient(300deg, #00bfff, #ff4c68, #ef8172);
+  background-size: 180% 180%;
+  animation: gradient-animation 18s ease infinite;
+}
+
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.icon-square {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.75rem;
+}
+
+.profile-img {
+  height: 100px;
+  border-radius: 50%;
+}
+
+.rowtitle{
+  height:100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.pad{
+  padding-top: 10px;
+}
+h1{
+  font-weight: bold;
+  font-size: 5rem;
+}
+.btn{
+  font-size: x-large;  
+}
+.tn{
+  background-color: transparent;
+  border:1px  solid white;
+  color: white;
+  margin:3%;
+}
+h3{
+  font-weight: bold;
+  font-size: xx-large;
+}
+.rowfeat{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding:100px;
+  justify-content: space-around;
+  font-size: large;
+  background-color: #fff;
+}
+body{
+  
+}

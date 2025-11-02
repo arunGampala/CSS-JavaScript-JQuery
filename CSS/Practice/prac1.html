@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .top,.topright{
+            display: inline-flex;
+        }
+        .container{
+            display: inline-flex;
+            flex-direction: column;
+        }
+        .container>*>*{
+            display: inline;
+        }
+
+        .container>*{
+            border:10px solid;
+            margin: 10px;
+            padding:10%;
+        }
+    </style>
+</head>
+<body>
+    <div class="test">
+        <div class="top">
+            <div class="container">
+                <div>
+                    <img src="./nike logo.png" alt="">
+                    <h2>
+                       LOGO
+                    </h2>
+                </div>
+                <div>
+                    <img src="./nike.jpeg" alt="">
+                    <h2>
+                       SHOE
+                    </h2>
+                </div>
+            </div>
+            <div class="product">
+
+            </div>
+        </div>
+        <div class="topright">
+            <h1>Product Name</h1>
+            <img src="./62ccac33-a1f2-49e7-85d3-f43771590e00.png" height="200">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium consequuntur est voluptatum aspernatur quia a ea eaque unde nisi corporis. Beatae adipisci corporis tempora. Fugit atque nihil laboriosam consequatur itaque.</p>
+        </div>
+    </div>
+</body>
+</html>
